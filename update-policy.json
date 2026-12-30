@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "application": "RedGhost",
+  "packageName": "com.averonlabs.redghost",
+  "minimumSupportedVersionCode": 1,
+  "mandatoryUpdatesEnabled": false,
+  "channels": {
+    "stable": {
+      "enabled": true
+    },
+    "beta": {
+      "enabled": false
+    }
+  }
+}
